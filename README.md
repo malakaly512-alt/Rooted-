@@ -15,16 +15,19 @@ Rooted is a youth-oriented brand project focused on building a unique brand iden
 - Mohamed Tharwat
 
 ## Work Plan
-1. Market Research and Analysis
-2. Internal Analysis
-3. Competitor Analysis
-4. Customer Analysis
-5. SWOT Analysis
-6. Marketing Objectives (SMART)
-7. Buyer Persona Development
-8. Unique Selling Proposition (USP)
-9. Marketing Strategy Development
-10. Final Project Presentation
+2- SWOT
+3- SMART objectives
+4 buyer persona
+5 USP
+6- 4Ps 
+7- Calendar
+8- Accounts
+content
+9- Media buying
+10 control
+organic\paid 
+11 recommendations
+
 
 ## Roles & Responsibilities
 Team members will collaborate on research, analysis, strategic planning, content development, and project presentation.
@@ -32,23 +35,9 @@ Team members will collaborate on research, analysis, strategic planning, content
 Individual roles and responsibilities will be assigned according to each member's tasks.
 
 ## KPIs
-- Brand Awareness
-- Social Media Reach
-- Engagement Rate
-- Audience Growth
-- Content Performance
+https://drive.google.com/file/d/1YRY5Q1ICtWC04--AH_n3fNIRg8uZvn0L/view?usp=sharing
 
 ## Instructor
 Tamer Elmoghazi
 
 ## Project Files
-- Market Research
-- Internal Analysis
-- Competitor Analysis
-- Customer Analysis
-- SWOT Analysis
-- SMART Marketing Objectives
-- Buyer Personas
-- USP
-- Marketing Strategy
-- Final Presentation
